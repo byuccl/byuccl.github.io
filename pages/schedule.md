@@ -5,6 +5,40 @@ title: Schedule
 
 # Lab Meeting Schedule
 
+## Winter 2027
+
+| Date | Speaker (Topic) |
+|------|-----------------|
+| Jan 7 |  No Meeting (first week of school) |
+| Jan 14 | |
+| Jan 21 | |
+| Jan 28 | |
+| Feb 4 | |
+| Feb 11 | |
+| Feb 18 | |
+| Feb 25 | |
+| Mar 4 | |
+| Mar 11 | |
+| Mar 18 | |
+| Mar 25 | |
+| Apr 1 | |
+| Apr 8 | |
+| Apr 15 | |
+
+** Ideas **
+
+* Andy's PCIe project
+* Vivado AI interface tool (ROSS)
+* SHREC workshop review
+* SecureBoot (overview and test)
+* ChipIR follow up discussion (data analysis)
+* Proton data analysis
+* Versal 2nd Generation overview
+* Radiation effects overview
+* Skills
+    * Tailscale
+    * TMux
+
 ## Fall 2026
 
 | Date | Speaker (Topic) |
@@ -23,20 +57,7 @@ title: Schedule
 | Nov 19 | Cancel (ChipIR and Travel) |
 | Nov 26 | No Meeting (Thanksgiving) |
 | Dec 3 | TBD |
-| Dec 10 | TBD |
-
-* Review of all summer experiments
-    * May TAMU STC chip test
-    * August SNL Versal test TAMU
-    * LMTF in June w/Sandia
-    * DTRA annual workshop
-    * SHREC annual workshop
-* Internships
-    * Preston's summer internship report (late September/October)
-    * Isaac's internship
-* Weekly radiation effects discussion
-* Versal 2nd Generation overview
-* Summer research presentations
+| Dec 10 | UC Davis test overview, Isaac internship |
 
 ## Winter 2026
 
