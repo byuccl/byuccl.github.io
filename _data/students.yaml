@@ -45,6 +45,10 @@ masters_students:
     last_name: Zaugg
     image: Chris_Zaugg.jpg
 
+  - first_name: David
+    last_name: Olson
+    image: david_olson.png
+
 undergrad_students:
   - first_name: Ethan
     last_name: Hunter
